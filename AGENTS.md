@@ -85,6 +85,7 @@ Agent 在执行 `git commit` 前必须：
 ### A. 项目形态
 
 - **本仓库是纯文档骨架**：Narrative Path Craft 是引擎，endless-corridor 是载体示例。**当前不创建 Cargo.toml / src 等 Rust 项目组件**，等引擎真正从 endless-corridor 抽离后再建 crate。
+- **Rust 线已搁置**：本仓与 endless-corridor 只作只读参考（对照设计、字段、管线），不从 Rust 仓搬代码，也不在这里继续推进 crate 抽离；当前主线是玄铁 (XuanTie) 版无尽回廊。
 - 核心思想：引擎从可玩示例中分离——先有能试玩、能排错的示例，再抽离出引擎。
 
 ### B. 授权与署名
